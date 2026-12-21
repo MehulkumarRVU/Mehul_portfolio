@@ -177,7 +177,7 @@ export function AboutSection() {
                 marginBottom: '48px',
               }}
             >
-              I don't limit myself to one discipline. I build, explore, create and turn ideas into reality — whether that means writing code, building a startup, designing a brand or capturing the world through a lens.
+              My path has moved from learning the fundamentals of computer science to building real products and early-stage ventures. I enjoy connecting technology with the needs of people — whether I'm developing AI-powered coaching tools, exploring better public-service workflows or prototyping connected devices. Each project teaches me to think beyond the code: understand the problem, build thoughtfully, test assumptions and keep improving.
             </motion.p>
 
             {/* Interests */}
