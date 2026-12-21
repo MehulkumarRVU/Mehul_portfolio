@@ -10,9 +10,9 @@ export const personal = {
     display: ['MEHUL', 'KUMAR', 'CHOUDHARY'],
   },
   tagline: 'Building Ideas Into Technology, Businesses & Experiences.',
-  intro: "I'm Mehul — a technology entrepreneur, AI/ML enthusiast, software developer and creative thinker. I work across engineering, entrepreneurship, business and design, turning ideas into products and experiences with real-world impact.",
-  subIntro: 'Building technology. Creating businesses. Exploring creativity.',
-  identity: 'Multidisciplinary Technology Entrepreneur & Creative Technologist',
+  intro: "I'm Mehul — a computer science student, technology entrepreneur and developer interested in turning complex ideas into useful products. My work brings together AI and machine learning, full-stack engineering, entrepreneurship and creative problem-solving.",
+  subIntro: 'From first idea to working prototype — I build, test and keep learning.',
+  identity: 'Technology Entrepreneur & Multidisciplinary Developer',
   location: 'Bengaluru, India',
   year: '2026',
 
@@ -42,7 +42,11 @@ export const personal = {
     twoPage: '/resume/Mehul_Kumar_Choudhary_2page_resume.pdf',
   },
 
-  about: `A multidisciplinary technology entrepreneur and creative technologist working across AI, software engineering, entrepreneurship, design and business. I don't limit myself to one discipline — I build, explore, create and turn ideas into reality.`,
+  about: `My journey is driven by curiosity and a desire to make ideas useful. I started by exploring how technology works, then moved from coursework and experiments into building applications, prototypes and ventures.
+
+Today, I work across software development, AI and machine learning, product thinking and entrepreneurship. Through Trinarix, I'm helping build PocketCoach AI; alongside that, projects such as Ration Connect and ResQPulse let me explore how technology can address practical challenges in public services and emergency assistance.
+
+I enjoy the full process: understanding a problem, shaping an idea, building the first version, learning from what doesn't work and improving it. I'm still learning, experimenting and looking for meaningful problems to solve.`,
 
   interests: [
     'AI and Machine Learning',
