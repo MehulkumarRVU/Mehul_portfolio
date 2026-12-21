@@ -38,6 +38,26 @@ Supported training categories include boxing, table tennis, badminton, gym worko
     year: '2025',
   },
   {
+    id: 'ration-connect',
+    title: 'Ration Connect',
+    subtitle: 'Making public distribution information more accessible.',
+    description: 'A digital public distribution information and logistics platform connecting households, fair price shops, warehouses, transporters and grievance teams.',
+    longDescription: `Ration Connect is a multi-role product prototype for improving visibility and coordination across public distribution workflows. It brings together household-facing information with operational tools for fair price shops, warehouses, transporters, administrators and grievance teams.
+
+The platform includes household registration and sign-in, sample entitlement and status views, consignment tracking with checkpoints, warehouse dispatch, dealer quantity verification, distribution workflows and grievance tracking. It also includes role-based access control, server-side sessions, PostgreSQL persistence and an accessible multilingual interface with English, Hindi and Kannada options.
+
+The repository uses fictional sample people, shops, routes and quantities. It is a product prototype and is not connected to government identity systems, official PDS records, GPS, ePoS or live ration distribution infrastructure.`,
+    role: 'Developer',
+    status: 'in-progress',
+    category: 'product',
+    tags: ['Full-Stack Development', 'Public-Service Technology', 'Logistics', 'Accessibility'],
+    technologies: ['Python', 'FastAPI', 'PostgreSQL', 'JavaScript', 'HTML', 'CSS', 'Vercel'],
+    github: 'https://github.com/504694009meahulchoudhary-ui/rationconnect-new',
+    featured: true,
+    coverColor: 'var(--accent-cyan)',
+    year: '2026',
+  },
+  {
     id: 'trinarix',
     title: 'Trinarix',
     subtitle: 'Building the future of AI products.',
@@ -74,6 +94,26 @@ This project was selected for the final round of MYOSA 4.0, a prestigious hardwa
     featured: true,
     coverColor: 'var(--accent-cyan)',
     year: '2024',
+  },
+  {
+    id: 'skin-disease-classification',
+    title: 'Skin Disease Classification',
+    subtitle: 'Deep learning for dermoscopic image classification.',
+    description: 'An educational deep learning project exploring the classification of seven skin-lesion categories using the HAM10000 dataset and MobileNetV2 transfer learning.',
+    longDescription: `This project explores an image-classification pipeline for seven skin-lesion categories using the HAM10000 dermoscopic image dataset. It is structured around dataset preparation, image preprocessing and augmentation, a MobileNetV2 transfer-learning architecture, model training, evaluation and a planned Streamlit interface.
+
+The repository includes scripts and instructions for preparing the dataset, training the model, evaluating predictions and presenting results. Reported performance figures in the project documentation are illustrative or expected targets unless confirmed by a completed evaluation run; they should not be interpreted as independently verified results.
+
+This is an academic learning project, not a clinically validated diagnostic system. It must not be used to diagnose medical conditions or guide treatment.`,
+    role: 'Developer',
+    status: 'in-progress',
+    category: 'engineering',
+    tags: ['AI/ML', 'Deep Learning', 'Computer Vision', 'Healthcare'],
+    technologies: ['Python', 'TensorFlow', 'Keras', 'MobileNetV2', 'Streamlit', 'scikit-learn'],
+    github: 'https://github.com/MehulkumarRVU/skin-disease-dl',
+    featured: true,
+    coverColor: 'var(--accent-violet)',
+    year: '2026',
   },
   {
     id: 'studio-h',
