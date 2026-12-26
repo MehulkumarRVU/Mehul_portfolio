@@ -27,7 +27,7 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Java', description: 'Object-oriented programming and enterprise applications' },
       { name: 'C', description: 'Systems programming and embedded development', relatedProjects: ['myosa-lifesaver'] },
       { name: 'C++', description: 'High-performance computing and competitive programming' },
-      { name: 'SQL', description: 'Database querying and data management', relatedProjects: ['pocketcoach-ai'] },
+      { name: 'SQL', description: 'Database querying and data management', relatedProjects: ['pocketcoach-ai', 'flowforge'] },
     ],
   },
   {
@@ -52,10 +52,13 @@ export const skillCategories: SkillCategory[] = [
     description: 'Designing and building scalable server-side systems and APIs.',
     color: 'var(--accent-cyan)',
     skills: [
-      { name: 'FastAPI', description: 'High-performance Python API framework', relatedProjects: ['pocketcoach-ai'] },
+      { name: 'FastAPI', description: 'High-performance Python API framework', relatedProjects: ['pocketcoach-ai', 'flowforge'] },
       { name: 'Node.js', description: 'JavaScript runtime for server-side development', relatedProjects: ['studio-h'] },
       { name: 'SQLAlchemy', description: 'Python ORM for database interactions', relatedProjects: ['pocketcoach-ai'] },
-      { name: 'REST APIs', description: 'Designing and implementing RESTful services' },
+      { name: 'REST APIs', description: 'Designing and implementing RESTful services', relatedProjects: ['flowforge', 'ration-connect', 'pocketcoach-ai'] },
+      { name: 'Authentication & Authorization', description: 'Password hashing, signed tokens, sessions and role-based access control', relatedProjects: ['flowforge', 'ration-connect', 'pocketcoach-ai'] },
+      { name: 'SQLAlchemy', description: 'Python ORM and database access patterns', relatedProjects: ['pocketcoach-ai', 'flowforge'] },
+      { name: 'Prometheus-style Metrics', description: 'Application health, request latency and operational metrics', relatedProjects: ['flowforge'] },
     ],
   },
   {
@@ -73,6 +76,9 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Random Forest', description: 'Ensemble learning for classification and regression' },
       { name: 'SVM', description: 'Support vector machines for classification' },
       { name: 'Neural Networks', description: 'Deep learning architectures and training' },
+      { name: 'Retrieval-Augmented Generation (RAG)', description: 'Planned Cortex capability for grounded retrieval over document collections' },
+      { name: 'Vector Search & Embeddings', description: 'Planned semantic retrieval using PostgreSQL with pgvector' },
+      { name: 'Agentic AI Workflows', description: 'Planned research and tool-orchestration workflows for Cortex' },
     ],
   },
   {
@@ -82,10 +88,11 @@ export const skillCategories: SkillCategory[] = [
     description: 'Managing and optimizing data storage and retrieval systems.',
     color: 'var(--accent-violet)',
     skills: [
-      { name: 'PostgreSQL', description: 'Primary relational database for production systems', relatedProjects: ['pocketcoach-ai'] },
+      { name: 'PostgreSQL', description: 'Relational database for application data and backend services', relatedProjects: ['pocketcoach-ai', 'ration-connect', 'flowforge'] },
+      { name: 'pgvector', description: 'Planned vector similarity search for the Cortex architecture' },
       { name: 'SQLite', description: 'Lightweight database for local and embedded use' },
       { name: 'Firebase', description: 'Real-time database and authentication', relatedProjects: ['myosa-lifesaver'] },
-      { name: 'Redis', description: 'In-memory caching and session management', relatedProjects: ['pocketcoach-ai'] },
+      { name: 'Redis', description: 'In-memory caching, queues and session support', relatedProjects: ['pocketcoach-ai'] },
     ],
   },
   {
@@ -96,6 +103,9 @@ export const skillCategories: SkillCategory[] = [
     color: 'var(--accent-cyan)',
     skills: [
       { name: 'Docker', description: 'Containerization for consistent deployments', relatedProjects: ['pocketcoach-ai'] },
+      { name: 'Vercel', description: 'Frontend hosting and deployment', relatedProjects: ['ration-connect'] },
+      { name: 'Render', description: 'Backend application hosting and deployment', relatedProjects: ['pocketcoach-ai'] },
+      { name: 'CI/CD & Deployment Validation', description: 'Build checks, deployment verification and release workflows' },
       { name: 'Git', description: 'Version control and collaborative development' },
       { name: 'GitHub', description: 'Code hosting and CI/CD workflows' },
       { name: 'Nginx', description: 'Web server and reverse proxy configuration' },
