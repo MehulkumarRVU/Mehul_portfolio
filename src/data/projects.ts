@@ -18,6 +18,44 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'flowforge',
+    title: 'FlowForge',
+    subtitle: 'Commerce and inventory API platform.',
+    description: 'A backend platform for commerce and inventory workflows, with customer accounts, role-based administration, product catalog foundations and operational metrics.',
+    longDescription: `FlowForge is a full-stack commerce and inventory platform focused on building reliable backend foundations for customer and admin workflows.
+
+The implemented foundation includes a FastAPI application with local SQLite support and PostgreSQL-ready configuration, Scrypt password hashing, HMAC-signed access tokens, customer registration, login and profile endpoints, admin role authorization, environment-based admin bootstrapping, health checks and in-process Prometheus-style and latency metrics.
+
+Commerce and inventory work includes product creation and catalog listing. The project is being developed as an extensible foundation for broader commerce operations.`,
+    role: 'Developer',
+    status: 'in-progress',
+    category: 'engineering',
+    tags: ['Backend Engineering', 'E-Commerce', 'Inventory Management', 'API Development'],
+    technologies: ['Python', 'FastAPI', 'SQLite', 'PostgreSQL', 'Scrypt', 'HMAC', 'Prometheus Metrics'],
+    featured: true,
+    coverColor: 'var(--accent-cyan)',
+    year: '2026',
+  },
+  {
+    id: 'cortex',
+    title: 'Cortex',
+    subtitle: 'An AI knowledge and research platform concept.',
+    description: 'A planned enterprise AI platform for searching organizational knowledge, conducting evidence-backed research and generating cited reports from documents.',
+    longDescription: `Cortex is a proposed enterprise knowledge and research platform designed to turn large document collections into searchable, evidence-backed answers and structured research outputs.
+
+The planned capabilities include document ingestion, hybrid retrieval-augmented generation (RAG), agentic research workflows, source-grounded citations, report generation, multi-tenant permissions, analytics and audit trails.
+
+The proposed architecture explores a Next.js and TypeScript interface, a FastAPI and Python backend, PostgreSQL with pgvector, orchestration with LangGraph, Redis and background workers, object storage and containerized deployment. These are design and roadmap choices; they should not be read as completed implementation or production capabilities.`,
+    role: 'Project Architect & Developer',
+    status: 'concept',
+    category: 'engineering',
+    tags: ['Artificial Intelligence', 'RAG', 'Agentic AI', 'Knowledge Management', 'Enterprise Software'],
+    technologies: ['Next.js', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'LangGraph', 'Redis', 'Docker'],
+    featured: false,
+    coverColor: 'var(--accent-violet)',
+    year: '2026',
+  },
+  {
     id: 'pocketcoach-ai',
     title: 'PocketCoach AI',
     subtitle: 'Coaching, Reimagined with AI.',
